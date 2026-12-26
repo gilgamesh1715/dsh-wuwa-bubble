@@ -519,7 +519,8 @@ try {
         $maxBx = [math]::Max(2.0, $sw - $BW - 2.0)
         if ($bx -gt $maxBx) { $bx = $maxBx }
         if ($by -lt 2.0) { $by = 2.0 }
-        $maxBy = [math]::Max(2.0, $sh - $BH - 2.0)
+        # 允许窗口底部不可见的阴影/透明边距超出屏幕 4px，让可见图标能与贴底的数值条真正垂直居中对齐。
+        $maxBy = [math]::Max(2.0, $sh - $BH + 4.0)
         if ($by -gt $maxBy) { $by = $maxBy }
         $badge.Left = $bx
         $badge.Top = $by
