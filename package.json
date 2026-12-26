@@ -1,0 +1,39 @@
+{
+  "name": "dsh-wuwa-bubble",
+  "version": "0.1.2",
+  "description": "DSH 的 WuwaTappo Codex 桌宠风对话框：只读 WuwaTappo 位置，用独立置顶小窗显示运行内容、直接审批、双击查看 DeepSeek 余额，不改 WuwaTappo。",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "gilgamesh1715",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gilgamesh1715/dsh-wuwa-bubble.git"
+  },
+  "homepage": "https://github.com/gilgamesh1715/dsh-wuwa-bubble#readme",
+  "bugs": {
+    "url": "https://github.com/gilgamesh1715/dsh-wuwa-bubble/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "wuwa",
+    "desktop-pet",
+    "bubble"
+  ],
+  "files": [
+    "index.js",
+    "lib",
+    "helper",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

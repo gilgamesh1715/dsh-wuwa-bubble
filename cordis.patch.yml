@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-wuwa-bubble
+      name: dsh-wuwa-bubble
+      config:
+        enabled: true
+        cdpPort: 9222
+        approvalFallbackMs: 0
