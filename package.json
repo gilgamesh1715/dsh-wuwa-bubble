@@ -1,6 +1,6 @@
 {
   "name": "dsh-wuwa-bubble",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "DSH 的 WuwaTappo Codex 桌宠风对话框：只读 WuwaTappo 位置，用独立置顶小窗显示运行内容、直接审批、双击查看 DeepSeek 余额，不改 WuwaTappo。",
   "type": "module",
   "main": "index.js",

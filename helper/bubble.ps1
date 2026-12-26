@@ -491,7 +491,8 @@ try {
         $maxLeft = [math]::Max(4.0, $sw - $W - 4.0)
         if ($left -lt 4.0) { $left = 4.0 }
         if ($left -gt $maxLeft) { $left = $maxLeft }
-        $gap = 6.0
+        # 桌宠图片框顶部有透明留白，让气泡底边稍微压进留白区，视觉上才不会离桌子太远。
+        $gap = -18.0
         $top = $py - $gap - ($H - $margin)
         if ($top -lt 4.0) { $top = $py + $ph + $gap - $margin }
         $maxTop = [math]::Max(4.0, $sh - $H - 4.0)
