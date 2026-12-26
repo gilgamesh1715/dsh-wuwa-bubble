@@ -292,7 +292,8 @@ try {
     }
 
     function Get-TargetOpacity {
-        if ($script:gameMode) { return 0.42 }
+        # 与 WuwaTappo 游戏模式下的 .pet-dock 透明度一致（当前为 0.2）。
+        if ($script:gameMode) { return 0.2 }
         return 1.0
     }
 
