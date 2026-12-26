@@ -512,9 +512,9 @@ try {
         $px = [double]$pet.x; $py = [double]$pet.y; $pw = [double]$pet.w; $ph = [double]$pet.h
         $BW = $badge.ActualWidth; if ($BW -le 0) { $BW = 32.0 }
         $BH = $badge.ActualHeight; if ($BH -le 0) { $BH = 32.0 }
-        # 小图标贴着桌宠侧边：靠左的桌宠放右侧，靠右的桌宠放左侧；略微压进宠物框，避免视觉上隔太远。
-        if (($px + $pw / 2.0) -gt ($sw / 2.0)) { $bx = $px - $BW + 18.0 } else { $bx = $px + $pw - 18.0 }
-        $by = $py + 10.0
+        # 小图标贴在桌宠底部数值条的左右两侧，并和数值条竖直居中对齐。
+        if (($px + $pw / 2.0) -gt ($sw / 2.0)) { $bx = $px - $BW + 18.0 } else { $bx = $px + $pw - 2.0 }
+        $by = $py + $ph - 20.0
         if ($bx -lt 2.0) { $bx = 2.0 }
         $maxBx = [math]::Max(2.0, $sw - $BW - 2.0)
         if ($bx -gt $maxBx) { $bx = $maxBx }
